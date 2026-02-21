@@ -1,0 +1,20 @@
+{
+  "name": "x402-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server exposing x402 DeFi data endpoints as AI-agent tools",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "x402-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["mcp", "x402", "defi", "ai-agent", "crypto"],
+  "author": "Sugi",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0"
+  }
+}
